@@ -1,6 +1,6 @@
 Thanks to [Staticman comment spam](https://github.com/cmbuckley/cmbuckley.github.io/pulls?q=is:pr+label:spam), I have had to enable [reCAPTCHA](https://developers.google.com/recaptcha/) on the blog.
 
-I chose to use invisible reCAPTCHA, which is the least obtrusive to visitors when commenting, however it _does_ require JavaScript to use. There is a `<noscript>` version of reCAPTCHA, but the [invisible version is not supported](https://developers.google.com/recaptcha/docs/faq#does-recaptcha-support-users-that-dont-have-javascript-enabled). It seemed best to use the JavaScript version (but I have added some tracking out of interest).
+I chose to use invisible reCAPTCHA, which is the least obtrusive to visitors when commenting, however it _does_ require JavaScript to use. There is a `<noscript>` version of reCAPTCHA, but the [invisible version is not supported](https://developers.google.com/recaptcha/docs/faq#does-recaptcha-support-users-that-dont-have-javascript-enabled). It seemed best to use the JavaScript version (but I added some tracking out of interest, which showed that no-one really visited the site without JavaScript enabled).
 
 ## Posting without JavaScript
 
